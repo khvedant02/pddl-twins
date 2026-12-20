@@ -1,0 +1,5636 @@
+{
+ "audit": {
+  "decoupled_by_type": {
+   "nae": 32,
+   "parity": 32,
+   "sat3": 32
+  },
+  "decoupled_equal_solution_counts": {
+   "nae": 5,
+   "parity": 32,
+   "sat3": 3
+  },
+  "decoupled_two_components": 96,
+  "hard_connected": 96,
+  "hard_max_branch_assignments": 59,
+  "hard_max_cpu_seconds_including_parse_and_replay": 0.593921,
+  "hard_min_branch_assignments": 3,
+  "hard_plans_checked": 96,
+  "hard_plans_differing_from_plant": 56,
+  "matched_controls": 192,
+  "tasks": 288
+ },
+ "audited": [
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "nae_blocks-gripper_n08_s5_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n08_s5_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 2,
+   "task": "nae_blocks-gripper_n08_s5_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "nae_blocks-gripper_n08_s6_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n08_s6_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n08_s6_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "nae_blocks-gripper_n08_s7_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n08_s7_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 6,
+   "task": "nae_blocks-gripper_n08_s7_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "nae_blocks-gripper_n08_s8_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 8,
+   "task": "nae_blocks-gripper_n08_s8_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n08_s8_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "nae_blocks-gripper_n12_s5_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n12_s5_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 12,
+   "task": "nae_blocks-gripper_n12_s5_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "nae_blocks-gripper_n12_s6_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 8,
+   "task": "nae_blocks-gripper_n12_s6_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 10,
+   "task": "nae_blocks-gripper_n12_s6_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "nae_blocks-gripper_n12_s7_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 16,
+   "task": "nae_blocks-gripper_n12_s7_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 24,
+   "task": "nae_blocks-gripper_n12_s7_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "nae_blocks-gripper_n12_s8_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 8,
+   "task": "nae_blocks-gripper_n12_s8_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 12,
+   "task": "nae_blocks-gripper_n12_s8_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "nae_blocks-gripper_n16_s5_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 24,
+   "task": "nae_blocks-gripper_n16_s5_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 14,
+   "task": "nae_blocks-gripper_n16_s5_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "nae_blocks-gripper_n16_s6_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 20,
+   "task": "nae_blocks-gripper_n16_s6_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 16,
+   "task": "nae_blocks-gripper_n16_s6_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "nae_blocks-gripper_n16_s7_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 36,
+   "task": "nae_blocks-gripper_n16_s7_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 18,
+   "task": "nae_blocks-gripper_n16_s7_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "nae_blocks-gripper_n16_s8_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 40,
+   "task": "nae_blocks-gripper_n16_s8_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 4,
+   "task": "nae_blocks-gripper_n16_s8_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "nae_blocks-gripper_n20_s5_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 32,
+   "task": "nae_blocks-gripper_n20_s5_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 28,
+   "task": "nae_blocks-gripper_n20_s5_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "nae_blocks-gripper_n20_s6_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 12,
+   "task": "nae_blocks-gripper_n20_s6_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 22,
+   "task": "nae_blocks-gripper_n20_s6_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "nae_blocks-gripper_n20_s7_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 48,
+   "task": "nae_blocks-gripper_n20_s7_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 10,
+   "task": "nae_blocks-gripper_n20_s7_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "nae_blocks-gripper_n20_s8_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 96,
+   "task": "nae_blocks-gripper_n20_s8_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 26,
+   "task": "nae_blocks-gripper_n20_s8_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "nae_blocks-satellite_n08_s5_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n08_s5_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n08_s5_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "nae_blocks-satellite_n08_s6_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n08_s6_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n08_s6_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "nae_blocks-satellite_n08_s7_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 8,
+   "task": "nae_blocks-satellite_n08_s7_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 2,
+   "task": "nae_blocks-satellite_n08_s7_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "nae_blocks-satellite_n08_s8_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n08_s8_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n08_s8_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "nae_blocks-satellite_n12_s5_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 24,
+   "task": "nae_blocks-satellite_n12_s5_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 24,
+   "task": "nae_blocks-satellite_n12_s5_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "nae_blocks-satellite_n12_s6_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n12_s6_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 6,
+   "task": "nae_blocks-satellite_n12_s6_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "nae_blocks-satellite_n12_s7_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n12_s7_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 8,
+   "task": "nae_blocks-satellite_n12_s7_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "nae_blocks-satellite_n12_s8_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 8,
+   "task": "nae_blocks-satellite_n12_s8_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 6,
+   "task": "nae_blocks-satellite_n12_s8_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "nae_blocks-satellite_n16_s5_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 12,
+   "task": "nae_blocks-satellite_n16_s5_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 2,
+   "task": "nae_blocks-satellite_n16_s5_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "nae_blocks-satellite_n16_s6_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 24,
+   "task": "nae_blocks-satellite_n16_s6_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 10,
+   "task": "nae_blocks-satellite_n16_s6_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "nae_blocks-satellite_n16_s7_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 12,
+   "task": "nae_blocks-satellite_n16_s7_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 56,
+   "task": "nae_blocks-satellite_n16_s7_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "nae_blocks-satellite_n16_s8_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 8,
+   "task": "nae_blocks-satellite_n16_s8_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 4,
+   "task": "nae_blocks-satellite_n16_s8_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "nae_blocks-satellite_n20_s5_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 36,
+   "task": "nae_blocks-satellite_n20_s5_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 34,
+   "task": "nae_blocks-satellite_n20_s5_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "nae_blocks-satellite_n20_s6_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 20,
+   "task": "nae_blocks-satellite_n20_s6_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 8,
+   "task": "nae_blocks-satellite_n20_s6_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "nae_blocks-satellite_n20_s7_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 24,
+   "task": "nae_blocks-satellite_n20_s7_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 78,
+   "task": "nae_blocks-satellite_n20_s7_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "nae_blocks-satellite_n20_s8_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 16,
+   "task": "nae_blocks-satellite_n20_s8_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 44,
+   "task": "nae_blocks-satellite_n20_s8_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "parity_blocks-gripper_n08_s5_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s5_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s5_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "parity_blocks-gripper_n08_s6_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s6_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s6_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "parity_blocks-gripper_n08_s7_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s7_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s7_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 256,
+   "task": "parity_blocks-gripper_n08_s8_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s8_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "6817629655d6188d79c364725b73a642c267351960dd607ad69d1036b4d730fe",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n08_s8_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "parity_blocks-gripper_n12_s5_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s5_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s5_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "parity_blocks-gripper_n12_s6_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s6_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s6_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "parity_blocks-gripper_n12_s7_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s7_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s7_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 4096,
+   "task": "parity_blocks-gripper_n12_s8_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s8_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "135b075eda224ab52b9a4952dd1cbb34317d13c8925fa83976884bd92fa95910",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n12_s8_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "parity_blocks-gripper_n16_s5_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s5_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s5_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "parity_blocks-gripper_n16_s6_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s6_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s6_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "parity_blocks-gripper_n16_s7_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s7_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s7_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 65536,
+   "task": "parity_blocks-gripper_n16_s8_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s8_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "411efb4c8ba6bd0e041234d417461b8ec242ed2fe09223cf34a2d811ff82b592",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n16_s8_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "parity_blocks-gripper_n20_s5_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s5_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s5_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "parity_blocks-gripper_n20_s6_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s6_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s6_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "parity_blocks-gripper_n20_s7_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s7_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s7_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1048576,
+   "task": "parity_blocks-gripper_n20_s8_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s8_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "c5ef9645edc5d79c441b088ec05599976edacfa7db5ce309716e794caead86e7",
+   "solutions": 1,
+   "task": "parity_blocks-gripper_n20_s8_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "parity_blocks-satellite_n08_s5_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s5_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s5_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "parity_blocks-satellite_n08_s6_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s6_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s6_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "parity_blocks-satellite_n08_s7_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s7_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s7_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 256,
+   "task": "parity_blocks-satellite_n08_s8_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s8_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "ecdd9b7e07833a3ab6742884bb7c2ce16ac90a5c88fd678847fce8f2d15cf837",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n08_s8_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "parity_blocks-satellite_n12_s5_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s5_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s5_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "parity_blocks-satellite_n12_s6_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s6_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s6_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "parity_blocks-satellite_n12_s7_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s7_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s7_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 4096,
+   "task": "parity_blocks-satellite_n12_s8_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s8_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "a216b121d81d9b4391510c48a167288229060c6378245b4ea85e7fdd4e4da9a0",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n12_s8_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "parity_blocks-satellite_n16_s5_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s5_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s5_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "parity_blocks-satellite_n16_s6_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s6_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s6_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "parity_blocks-satellite_n16_s7_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s7_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s7_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 65536,
+   "task": "parity_blocks-satellite_n16_s8_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s8_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "5122fc47e6e952343a004907eb8ab73eb816da10ce79807631b37ae1d68c4f3c",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n16_s8_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "parity_blocks-satellite_n20_s5_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s5_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s5_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "parity_blocks-satellite_n20_s6_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s6_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s6_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "parity_blocks-satellite_n20_s7_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s7_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s7_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1048576,
+   "task": "parity_blocks-satellite_n20_s8_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s8_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "4d20fef5f8d98ae998289da87577701205c7fb57ebbc7665f30ad2f4cdddaf66",
+   "solutions": 1,
+   "task": "parity_blocks-satellite_n20_s8_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s5_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 2,
+   "task": "sat3_r4p26_blocks-gripper_n08_s5_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 3,
+   "task": "sat3_r4p26_blocks-gripper_n08_s5_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s6_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 2,
+   "task": "sat3_r4p26_blocks-gripper_n08_s6_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 4,
+   "task": "sat3_r4p26_blocks-gripper_n08_s6_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s7_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 2,
+   "task": "sat3_r4p26_blocks-gripper_n08_s7_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 5,
+   "task": "sat3_r4p26_blocks-gripper_n08_s7_hard"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s8_compatible"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 1,
+   "task": "sat3_r4p26_blocks-gripper_n08_s8_decoupled"
+  },
+  {
+   "cost": 20,
+   "physical_sha256": "4f121788d6d382f02a6f806bf00fbc72b7e7621e76d764fa043848cc8f66d49c",
+   "solutions": 5,
+   "task": "sat3_r4p26_blocks-gripper_n08_s8_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s5_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 12,
+   "task": "sat3_r4p26_blocks-gripper_n12_s5_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 23,
+   "task": "sat3_r4p26_blocks-gripper_n12_s5_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s6_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 3,
+   "task": "sat3_r4p26_blocks-gripper_n12_s6_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 25,
+   "task": "sat3_r4p26_blocks-gripper_n12_s6_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s7_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 10,
+   "task": "sat3_r4p26_blocks-gripper_n12_s7_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 16,
+   "task": "sat3_r4p26_blocks-gripper_n12_s7_hard"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s8_compatible"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 4,
+   "task": "sat3_r4p26_blocks-gripper_n12_s8_decoupled"
+  },
+  {
+   "cost": 30,
+   "physical_sha256": "83defc71805603481662d96b6fe90d53b7c733fe9c9c6e10b12e4dc4c0607575",
+   "solutions": 25,
+   "task": "sat3_r4p26_blocks-gripper_n12_s8_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s5_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 12,
+   "task": "sat3_r4p26_blocks-gripper_n16_s5_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 56,
+   "task": "sat3_r4p26_blocks-gripper_n16_s5_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s6_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 8,
+   "task": "sat3_r4p26_blocks-gripper_n16_s6_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 16,
+   "task": "sat3_r4p26_blocks-gripper_n16_s6_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s7_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 20,
+   "task": "sat3_r4p26_blocks-gripper_n16_s7_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 20,
+   "task": "sat3_r4p26_blocks-gripper_n16_s7_hard"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s8_compatible"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 12,
+   "task": "sat3_r4p26_blocks-gripper_n16_s8_decoupled"
+  },
+  {
+   "cost": 40,
+   "physical_sha256": "b96b8379e64eaf6f6be083793beff160b22d798a7d5aa8e832f96a03731fe18f",
+   "solutions": 12,
+   "task": "sat3_r4p26_blocks-gripper_n16_s8_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s5_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 299,
+   "task": "sat3_r4p26_blocks-gripper_n20_s5_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 71,
+   "task": "sat3_r4p26_blocks-gripper_n20_s5_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s6_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 36,
+   "task": "sat3_r4p26_blocks-gripper_n20_s6_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 49,
+   "task": "sat3_r4p26_blocks-gripper_n20_s6_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s7_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 100,
+   "task": "sat3_r4p26_blocks-gripper_n20_s7_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 27,
+   "task": "sat3_r4p26_blocks-gripper_n20_s7_hard"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s8_compatible"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 80,
+   "task": "sat3_r4p26_blocks-gripper_n20_s8_decoupled"
+  },
+  {
+   "cost": 50,
+   "physical_sha256": "86b3edac4684e3e9713eb874c9b2dd182b65dde40af20b531cedb14bd6cfdba2",
+   "solutions": 28,
+   "task": "sat3_r4p26_blocks-gripper_n20_s8_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s5_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s5_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s5_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s6_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 4,
+   "task": "sat3_r4p26_blocks-satellite_n08_s6_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 6,
+   "task": "sat3_r4p26_blocks-satellite_n08_s6_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s7_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s7_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 10,
+   "task": "sat3_r4p26_blocks-satellite_n08_s7_hard"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s8_compatible"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s8_decoupled"
+  },
+  {
+   "cost": 24,
+   "physical_sha256": "e6091c3fdb6ac5968186a871a3bced031a2389a6d5640c0266137a0c7dfaf46b",
+   "solutions": 10,
+   "task": "sat3_r4p26_blocks-satellite_n08_s8_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s5_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 1,
+   "task": "sat3_r4p26_blocks-satellite_n12_s5_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 5,
+   "task": "sat3_r4p26_blocks-satellite_n12_s5_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s6_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 2,
+   "task": "sat3_r4p26_blocks-satellite_n12_s6_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 6,
+   "task": "sat3_r4p26_blocks-satellite_n12_s6_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s7_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 6,
+   "task": "sat3_r4p26_blocks-satellite_n12_s7_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 11,
+   "task": "sat3_r4p26_blocks-satellite_n12_s7_hard"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s8_compatible"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 4,
+   "task": "sat3_r4p26_blocks-satellite_n12_s8_decoupled"
+  },
+  {
+   "cost": 36,
+   "physical_sha256": "5c5da8d56c3824eda2d04f388b5c7c3b4f9ef441b961d214d3ed79eee8208f9a",
+   "solutions": 18,
+   "task": "sat3_r4p26_blocks-satellite_n12_s8_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s5_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 18,
+   "task": "sat3_r4p26_blocks-satellite_n16_s5_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 8,
+   "task": "sat3_r4p26_blocks-satellite_n16_s5_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s6_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 30,
+   "task": "sat3_r4p26_blocks-satellite_n16_s6_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 19,
+   "task": "sat3_r4p26_blocks-satellite_n16_s6_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s7_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 6,
+   "task": "sat3_r4p26_blocks-satellite_n16_s7_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 22,
+   "task": "sat3_r4p26_blocks-satellite_n16_s7_hard"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s8_compatible"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 51,
+   "task": "sat3_r4p26_blocks-satellite_n16_s8_decoupled"
+  },
+  {
+   "cost": 48,
+   "physical_sha256": "29cff0400403e6e581af61be83144b9818a043082c3bdf27ea0941a6d233c754",
+   "solutions": 14,
+   "task": "sat3_r4p26_blocks-satellite_n16_s8_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s5_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 57,
+   "task": "sat3_r4p26_blocks-satellite_n20_s5_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 115,
+   "task": "sat3_r4p26_blocks-satellite_n20_s5_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s6_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 4,
+   "task": "sat3_r4p26_blocks-satellite_n20_s6_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 144,
+   "task": "sat3_r4p26_blocks-satellite_n20_s6_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s7_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 30,
+   "task": "sat3_r4p26_blocks-satellite_n20_s7_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 18,
+   "task": "sat3_r4p26_blocks-satellite_n20_s7_hard"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s8_compatible"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 52,
+   "task": "sat3_r4p26_blocks-satellite_n20_s8_decoupled"
+  },
+  {
+   "cost": 60,
+   "physical_sha256": "acc3f9b54d9a749470cfe2e7b3342551ca9e5f401196b59f76713c9a75d5aa21",
+   "solutions": 138,
+   "task": "sat3_r4p26_blocks-satellite_n20_s8_hard"
+  }
+ ],
+ "manifest_counts": {
+  "accepted": 288,
+  "accepted_hard": 96,
+  "not_applicable": 0,
+  "rejected": 0,
+  "rejected_by_stage": {}
+ },
+ "prefixes": [
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n08_s5",
+   "hard_dead": 15,
+   "internal": 0,
+   "n": 8,
+   "open": 16,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n08_s6",
+   "hard_dead": 7,
+   "internal": 1,
+   "n": 8,
+   "open": 8,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n08_s7",
+   "hard_dead": 15,
+   "internal": 0,
+   "n": 8,
+   "open": 16,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n08_s8",
+   "hard_dead": 7,
+   "internal": 1,
+   "n": 8,
+   "open": 8,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n12_s5",
+   "hard_dead": 31,
+   "internal": 1,
+   "n": 12,
+   "open": 32,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n12_s6",
+   "hard_dead": 63,
+   "internal": 0,
+   "n": 12,
+   "open": 64,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n12_s7",
+   "hard_dead": 31,
+   "internal": 1,
+   "n": 12,
+   "open": 32,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n12_s8",
+   "hard_dead": 31,
+   "internal": 1,
+   "n": 12,
+   "open": 32,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n16_s5",
+   "hard_dead": 127,
+   "internal": 1,
+   "n": 16,
+   "open": 128,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n16_s6",
+   "hard_dead": 127,
+   "internal": 1,
+   "n": 16,
+   "open": 128,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n16_s7",
+   "hard_dead": 63,
+   "internal": 2,
+   "n": 16,
+   "open": 64,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n16_s8",
+   "hard_dead": 63,
+   "internal": 2,
+   "n": 16,
+   "open": 64,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n20_s5",
+   "hard_dead": 255,
+   "internal": 2,
+   "n": 20,
+   "open": 256,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n20_s6",
+   "hard_dead": 63,
+   "internal": 4,
+   "n": 20,
+   "open": 64,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n20_s7",
+   "hard_dead": 511,
+   "internal": 1,
+   "n": 20,
+   "open": 512,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-gripper_n20_s8",
+   "hard_dead": 255,
+   "internal": 2,
+   "n": 20,
+   "open": 256,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n08_s5",
+   "hard_dead": 15,
+   "internal": 0,
+   "n": 8,
+   "open": 16,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n08_s6",
+   "hard_dead": 7,
+   "internal": 1,
+   "n": 8,
+   "open": 8,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n08_s7",
+   "hard_dead": 15,
+   "internal": 0,
+   "n": 8,
+   "open": 16,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n08_s8",
+   "hard_dead": 7,
+   "internal": 1,
+   "n": 8,
+   "open": 8,
+   "prefixes": 16
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n12_s5",
+   "hard_dead": 15,
+   "internal": 2,
+   "n": 12,
+   "open": 16,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n12_s6",
+   "hard_dead": 31,
+   "internal": 1,
+   "n": 12,
+   "open": 32,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n12_s7",
+   "hard_dead": 31,
+   "internal": 1,
+   "n": 12,
+   "open": 32,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n12_s8",
+   "hard_dead": 31,
+   "internal": 1,
+   "n": 12,
+   "open": 32,
+   "prefixes": 64
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n16_s5",
+   "hard_dead": 127,
+   "internal": 1,
+   "n": 16,
+   "open": 128,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n16_s6",
+   "hard_dead": 127,
+   "internal": 1,
+   "n": 16,
+   "open": 128,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n16_s7",
+   "hard_dead": 127,
+   "internal": 1,
+   "n": 16,
+   "open": 128,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n16_s8",
+   "hard_dead": 255,
+   "internal": 0,
+   "n": 16,
+   "open": 256,
+   "prefixes": 256
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n20_s5",
+   "hard_dead": 127,
+   "internal": 3,
+   "n": 20,
+   "open": 128,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n20_s6",
+   "hard_dead": 255,
+   "internal": 2,
+   "n": 20,
+   "open": 256,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n20_s7",
+   "hard_dead": 511,
+   "internal": 1,
+   "n": 20,
+   "open": 512,
+   "prefixes": 1024
+  },
+  {
+   "decoupled_dead": 0,
+   "extendible": 1,
+   "group": "parity_blocks-satellite_n20_s8",
+   "hard_dead": 511,
+   "internal": 1,
+   "n": 20,
+   "open": 512,
+   "prefixes": 1024
+  }
+ ],
+ "records": [
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-gripper_n08_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n08_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 2,
+   "task": "nae_blocks-gripper_n08_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 30,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-gripper_n08_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n08_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 30,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n08_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 26,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-gripper_n08_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n08_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 26,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 6,
+   "task": "nae_blocks-gripper_n08_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 26,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-gripper_n08_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-gripper_n08_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 26,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n08_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-gripper_n12_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n12_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 12,
+   "task": "nae_blocks-gripper_n12_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 38,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-gripper_n12_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-gripper_n12_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 38,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 10,
+   "task": "nae_blocks-gripper_n12_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-gripper_n12_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 16,
+   "task": "nae_blocks-gripper_n12_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 24,
+   "task": "nae_blocks-gripper_n12_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 34,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-gripper_n12_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-gripper_n12_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 34,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 12,
+   "task": "nae_blocks-gripper_n12_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-gripper_n16_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 24,
+   "task": "nae_blocks-gripper_n16_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 14,
+   "task": "nae_blocks-gripper_n16_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 44,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-gripper_n16_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 20,
+   "task": "nae_blocks-gripper_n16_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 44,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 16,
+   "task": "nae_blocks-gripper_n16_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 50,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-gripper_n16_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 36,
+   "task": "nae_blocks-gripper_n16_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 50,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 18,
+   "task": "nae_blocks-gripper_n16_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 46,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-gripper_n16_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 40,
+   "task": "nae_blocks-gripper_n16_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 46,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-gripper_n16_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-gripper_n20_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 32,
+   "task": "nae_blocks-gripper_n20_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 28,
+   "task": "nae_blocks-gripper_n20_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 66,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-gripper_n20_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 12,
+   "task": "nae_blocks-gripper_n20_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 66,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 22,
+   "task": "nae_blocks-gripper_n20_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-gripper_n20_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 48,
+   "task": "nae_blocks-gripper_n20_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 10,
+   "task": "nae_blocks-gripper_n20_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 54,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-gripper_n20_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 96,
+   "task": "nae_blocks-gripper_n20_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 54,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 26,
+   "task": "nae_blocks-gripper_n20_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-satellite_n08_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n08_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n08_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-satellite_n08_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n08_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n08_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-satellite_n08_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-satellite_n08_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 2,
+   "task": "nae_blocks-satellite_n08_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 30,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "nae_blocks-satellite_n08_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n08_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 30,
+   "demand_type": "nae",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n08_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 36,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-satellite_n12_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 24,
+   "task": "nae_blocks-satellite_n12_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 36,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 24,
+   "task": "nae_blocks-satellite_n12_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-satellite_n12_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n12_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 6,
+   "task": "nae_blocks-satellite_n12_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-satellite_n12_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n12_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-satellite_n12_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "nae_blocks-satellite_n12_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-satellite_n12_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "nae",
+   "n": 12,
+   "satisfying_allocations": 6,
+   "task": "nae_blocks-satellite_n12_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-satellite_n16_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 12,
+   "task": "nae_blocks-satellite_n16_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 2,
+   "task": "nae_blocks-satellite_n16_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 50,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-satellite_n16_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 24,
+   "task": "nae_blocks-satellite_n16_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 50,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 10,
+   "task": "nae_blocks-satellite_n16_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-satellite_n16_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 12,
+   "task": "nae_blocks-satellite_n16_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 56,
+   "task": "nae_blocks-satellite_n16_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 48,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "nae_blocks-satellite_n16_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-satellite_n16_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 48,
+   "demand_type": "nae",
+   "n": 16,
+   "satisfying_allocations": 4,
+   "task": "nae_blocks-satellite_n16_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-satellite_n20_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 36,
+   "task": "nae_blocks-satellite_n20_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 34,
+   "task": "nae_blocks-satellite_n20_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 70,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-satellite_n20_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 20,
+   "task": "nae_blocks-satellite_n20_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 70,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 8,
+   "task": "nae_blocks-satellite_n20_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-satellite_n20_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 24,
+   "task": "nae_blocks-satellite_n20_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 78,
+   "task": "nae_blocks-satellite_n20_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 70,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "nae_blocks-satellite_n20_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 16,
+   "task": "nae_blocks-satellite_n20_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 70,
+   "demand_type": "nae",
+   "n": 20,
+   "satisfying_allocations": 44,
+   "task": "nae_blocks-satellite_n20_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 32,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-gripper_n08_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 32,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-gripper_n08_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-gripper_n08_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-gripper_n08_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n08_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 36,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-gripper_n12_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 36,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-gripper_n12_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 36,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-gripper_n12_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 36,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-gripper_n12_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n12_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 56,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-gripper_n16_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 56,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 56,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-gripper_n16_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 56,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 44,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-gripper_n16_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 44,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 44,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-gripper_n16_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 44,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n16_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-gripper_n20_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 48,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-gripper_n20_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 48,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-gripper_n20_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-gripper_n20_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-gripper_n20_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-satellite_n08_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-satellite_n08_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 32,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-satellite_n08_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 32,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "parity_blocks-satellite_n08_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 24,
+   "demand_type": "parity",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n08_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 32,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-satellite_n12_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 32,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-satellite_n12_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-satellite_n12_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "parity_blocks-satellite_n12_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 40,
+   "demand_type": "parity",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n12_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-satellite_n16_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-satellite_n16_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-satellite_n16_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "parity_blocks-satellite_n16_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "parity",
+   "n": 16,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n16_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-satellite_n20_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-satellite_n20_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 60,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-satellite_n20_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 68,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "parity_blocks-satellite_n20_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 64,
+   "demand_type": "parity",
+   "n": 20,
+   "satisfying_allocations": 1,
+   "task": "parity_blocks-satellite_n20_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 2,
+   "task": "sat3_r4p26_blocks-gripper_n08_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 3,
+   "task": "sat3_r4p26_blocks-gripper_n08_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 29,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 2,
+   "task": "sat3_r4p26_blocks-gripper_n08_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 29,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "sat3_r4p26_blocks-gripper_n08_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 2,
+   "task": "sat3_r4p26_blocks-gripper_n08_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 28,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 5,
+   "task": "sat3_r4p26_blocks-gripper_n08_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 29,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-gripper_n08_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "sat3_r4p26_blocks-gripper_n08_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 29,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 5,
+   "task": "sat3_r4p26_blocks-gripper_n08_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 12,
+   "task": "sat3_r4p26_blocks-gripper_n12_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 23,
+   "task": "sat3_r4p26_blocks-gripper_n12_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 3,
+   "task": "sat3_r4p26_blocks-gripper_n12_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 42,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 25,
+   "task": "sat3_r4p26_blocks-gripper_n12_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 41,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 10,
+   "task": "sat3_r4p26_blocks-gripper_n12_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 41,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 16,
+   "task": "sat3_r4p26_blocks-gripper_n12_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 43,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-gripper_n12_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4,
+   "task": "sat3_r4p26_blocks-gripper_n12_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 43,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 25,
+   "task": "sat3_r4p26_blocks-gripper_n12_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 62,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 12,
+   "task": "sat3_r4p26_blocks-gripper_n16_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 62,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 56,
+   "task": "sat3_r4p26_blocks-gripper_n16_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 49,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 8,
+   "task": "sat3_r4p26_blocks-gripper_n16_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 49,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 16,
+   "task": "sat3_r4p26_blocks-gripper_n16_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 20,
+   "task": "sat3_r4p26_blocks-gripper_n16_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 20,
+   "task": "sat3_r4p26_blocks-gripper_n16_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 54,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-gripper_n16_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 12,
+   "task": "sat3_r4p26_blocks-gripper_n16_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 54,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 12,
+   "task": "sat3_r4p26_blocks-gripper_n16_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 77,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 299,
+   "task": "sat3_r4p26_blocks-gripper_n20_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 77,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 71,
+   "task": "sat3_r4p26_blocks-gripper_n20_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 66,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 36,
+   "task": "sat3_r4p26_blocks-gripper_n20_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 66,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 49,
+   "task": "sat3_r4p26_blocks-gripper_n20_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 71,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 100,
+   "task": "sat3_r4p26_blocks-gripper_n20_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 71,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 27,
+   "task": "sat3_r4p26_blocks-gripper_n20_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 63,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-gripper_n20_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 80,
+   "task": "sat3_r4p26_blocks-gripper_n20_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 63,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 28,
+   "task": "sat3_r4p26_blocks-gripper_n20_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 30,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 30,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 31,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 4,
+   "task": "sat3_r4p26_blocks-satellite_n08_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 31,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 6,
+   "task": "sat3_r4p26_blocks-satellite_n08_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 29,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 29,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 10,
+   "task": "sat3_r4p26_blocks-satellite_n08_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 33,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 256,
+   "task": "sat3_r4p26_blocks-satellite_n08_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    4,
+    4
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 1,
+   "task": "sat3_r4p26_blocks-satellite_n08_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    8
+   ],
+   "components": 1,
+   "cross_parent_clauses": 33,
+   "demand_type": "sat3",
+   "n": 8,
+   "satisfying_allocations": 10,
+   "task": "sat3_r4p26_blocks-satellite_n08_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 45,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 1,
+   "task": "sat3_r4p26_blocks-satellite_n12_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 45,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 5,
+   "task": "sat3_r4p26_blocks-satellite_n12_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 37,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 2,
+   "task": "sat3_r4p26_blocks-satellite_n12_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 37,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 6,
+   "task": "sat3_r4p26_blocks-satellite_n12_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 39,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 6,
+   "task": "sat3_r4p26_blocks-satellite_n12_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 39,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 11,
+   "task": "sat3_r4p26_blocks-satellite_n12_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 41,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4096,
+   "task": "sat3_r4p26_blocks-satellite_n12_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    6,
+    6
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 4,
+   "task": "sat3_r4p26_blocks-satellite_n12_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    12
+   ],
+   "components": 1,
+   "cross_parent_clauses": 41,
+   "demand_type": "sat3",
+   "n": 12,
+   "satisfying_allocations": 18,
+   "task": "sat3_r4p26_blocks-satellite_n12_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 55,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 18,
+   "task": "sat3_r4p26_blocks-satellite_n16_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 55,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 8,
+   "task": "sat3_r4p26_blocks-satellite_n16_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 55,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 30,
+   "task": "sat3_r4p26_blocks-satellite_n16_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 55,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 19,
+   "task": "sat3_r4p26_blocks-satellite_n16_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 54,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 6,
+   "task": "sat3_r4p26_blocks-satellite_n16_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 54,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 22,
+   "task": "sat3_r4p26_blocks-satellite_n16_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 65536,
+   "task": "sat3_r4p26_blocks-satellite_n16_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    8,
+    8
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 51,
+   "task": "sat3_r4p26_blocks-satellite_n16_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    16
+   ],
+   "components": 1,
+   "cross_parent_clauses": 52,
+   "demand_type": "sat3",
+   "n": 16,
+   "satisfying_allocations": 14,
+   "task": "sat3_r4p26_blocks-satellite_n16_s8_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 65,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s5_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 57,
+   "task": "sat3_r4p26_blocks-satellite_n20_s5_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 65,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 115,
+   "task": "sat3_r4p26_blocks-satellite_n20_s5_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 72,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s6_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 4,
+   "task": "sat3_r4p26_blocks-satellite_n20_s6_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 72,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 144,
+   "task": "sat3_r4p26_blocks-satellite_n20_s6_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 67,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s7_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 30,
+   "task": "sat3_r4p26_blocks-satellite_n20_s7_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 67,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 18,
+   "task": "sat3_r4p26_blocks-satellite_n20_s7_hard",
+   "variant": "hard"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 74,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 1048576,
+   "task": "sat3_r4p26_blocks-satellite_n20_s8_compatible",
+   "variant": "compatible"
+  },
+  {
+   "component_sizes": [
+    10,
+    10
+   ],
+   "components": 2,
+   "cross_parent_clauses": 0,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 52,
+   "task": "sat3_r4p26_blocks-satellite_n20_s8_decoupled",
+   "variant": "decoupled"
+  },
+  {
+   "component_sizes": [
+    20
+   ],
+   "components": 1,
+   "cross_parent_clauses": 74,
+   "demand_type": "sat3",
+   "n": 20,
+   "satisfying_allocations": 138,
+   "task": "sat3_r4p26_blocks-satellite_n20_s8_hard",
+   "variant": "hard"
+  }
+ ]
+}

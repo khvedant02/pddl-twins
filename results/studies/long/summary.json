@@ -1,0 +1,199 @@
+{
+ "complete_blocks": {
+  "decoupled": [],
+  "hard": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "hard": {
+  "lama_first": {
+   "agree_with_archive_at_10": 96,
+   "archived_compatible_within_10": 96,
+   "archived_within_10": 22,
+   "by_demand": {
+    "nae": 8,
+    "parity": 3,
+    "sat3": 11
+   },
+   "by_n": {
+    "8": 14,
+    "12": 4,
+    "16": 4,
+    "20": 0
+   },
+   "by_pair": {
+    "blocks:gripper": 6,
+    "blocks:satellite": 16
+   },
+   "by_seed": {
+    "1": 6,
+    "2": 7,
+    "3": 3,
+    "4": 6
+   },
+   "cpu_seconds_of_solves": [
+    0.3231,
+    0.3262,
+    0.3316,
+    0.3346,
+    0.3527,
+    0.3621,
+    0.3726,
+    0.3824,
+    0.383,
+    0.3835,
+    0.384,
+    0.388,
+    0.4164,
+    0.4199,
+    0.6228,
+    0.6998,
+    0.7066,
+    0.7249,
+    1.1178,
+    1.4121,
+    1.6657,
+    1.751
+   ],
+   "cumulative": {
+    "1": 18,
+    "3": 22,
+    "10": 22,
+    "30": 22,
+    "60": 22,
+    "100": 22,
+    "150": 22,
+    "200": 22,
+    "250": 22,
+    "300": 22
+   },
+   "groups": 96,
+   "memory_outs": 74,
+   "new_within_300": {},
+   "shortest_plans": 2,
+   "solved_within_10": 22,
+   "solved_within_300": 22,
+   "solved_within_60": 22,
+   "versus_compatible": {
+    "both": 22,
+    "first": 22,
+    "first_only": 0,
+    "neither": 0,
+    "p_mcnemar": 1.0587911840678754e-22,
+    "second": 96,
+    "second_only": 74
+   }
+  },
+  "lazy_gbfs_ff": {
+   "agree_with_archive_at_10": 96,
+   "archived_compatible_within_10": 96,
+   "archived_within_10": 23,
+   "by_demand": {
+    "nae": 9,
+    "parity": 5,
+    "sat3": 12
+   },
+   "by_n": {
+    "8": 17,
+    "12": 4,
+    "16": 4,
+    "20": 1
+   },
+   "by_pair": {
+    "blocks:gripper": 8,
+    "blocks:satellite": 18
+   },
+   "by_seed": {
+    "1": 7,
+    "2": 7,
+    "3": 5,
+    "4": 7
+   },
+   "cpu_seconds_of_solves": [
+    0.3192,
+    0.3242,
+    0.3253,
+    0.3284,
+    0.3286,
+    0.3599,
+    0.3763,
+    0.3811,
+    0.3965,
+    0.4032,
+    0.4087,
+    0.6048,
+    0.6194,
+    0.6543,
+    0.9984,
+    1.1696,
+    1.2439,
+    1.6041,
+    2.3167,
+    2.4597,
+    2.6339,
+    4.2855,
+    6.7855,
+    13.4902,
+    15.1345,
+    41.9879
+   ],
+   "cumulative": {
+    "1": 15,
+    "3": 21,
+    "10": 23,
+    "30": 25,
+    "60": 26,
+    "100": 26,
+    "150": 26,
+    "200": 26,
+    "250": 26,
+    "300": 26
+   },
+   "groups": 96,
+   "memory_outs": 37,
+   "new_within_300": {
+    "nae_blocks-gripper_n08_s1": 41.9879,
+    "parity_blocks-satellite_n08_s3": 15.1345,
+    "parity_blocks-satellite_n08_s4": 13.4902
+   },
+   "shortest_plans": 1,
+   "solved_within_10": 23,
+   "solved_within_300": 26,
+   "solved_within_60": 26,
+   "versus_compatible": {
+    "both": 26,
+    "first": 26,
+    "first_only": 0,
+    "neither": 0,
+    "p_mcnemar": 1.6940658945086007e-21,
+    "second": 96,
+    "second_only": 70
+   }
+  }
+ },
+ "partial": false,
+ "stats": {
+  "attempts": 192,
+  "interrupted": 5,
+  "late": 0,
+  "replayed": 48,
+  "statuses": {
+   "memory_out": 111,
+   "solved": 48,
+   "timeout": 33
+  },
+  "workers_lowered": [
+   {
+    "event": "workers_lowered",
+    "reason": "first session (5 workers): memory pressure level 2 after a LAMA-first memory-out at 04:49:56Z and 4 machine-guard suspensions; stopped by SIGTERM at 04:52:31Z after its three oldest runs ended; resumed at 3 workers per protocol",
+    "study": "long",
+    "time": "2026-12-15T04:52:40Z",
+    "type": "event",
+    "workers": 3
+   }
+  ]
+ }
+}
