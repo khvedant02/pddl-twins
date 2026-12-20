@@ -1,0 +1,11 @@
+set,tasks with certificate,solved by an optimal config,agree,disagree,disagreeing tasks
+expressivity,not available: no task with a certified optimal cost,,,,
+fusion_baseline_default,10,10,10,0,
+fusion_baseline_diverse,61,61,61,0,
+fusion_certified,30,30,30,0,
+fusion_constrained,53,53,53,0,
+fusion_coupled,21,21,21,0,
+hardness,288,155,155,0,
+reference_corpus,not available: no task with a certified optimal cost,,,,
+reference_parents,not available: no task with a certified optimal cost,,,,
+universal_all,120,120,120,0,

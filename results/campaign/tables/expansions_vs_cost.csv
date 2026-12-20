@@ -1,0 +1,41 @@
+set,config,n,"rho(cost, expansions)",95% CI,"rho(ground ops, expansions)",95% CI ,median expansions [IQR]
+expressivity / astar_blind,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+expressivity / astar_lmcut,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+expressivity / lazy_gbfs_ff,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+expressivity / lama_first,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+fusion_baseline_default,astar_blind,10,0.1480989155199189,"[-0.52, 1.00]",-0.08408714554166792,"[-0.61, 0.65]","2 [2, 5]"
+fusion_baseline_default,astar_lmcut,10,0.1480989155199189,"[-0.52, 1.00]",-0.08408714554166792,"[-0.61, 0.65]","2 [2, 4]"
+fusion_baseline_default,lazy_gbfs_ff,10,0.1480989155199189,"[-0.52, 1.00]",-0.08408714554166792,"[-0.61, 0.65]","1 [1, 2]"
+fusion_baseline_default,lama_first,10,0.1480989155199189,"[-0.52, 1.00]",-0.08408714554166792,"[-0.61, 0.65]","1 [1, 2]"
+fusion_baseline_diverse,astar_blind,46,0.3259269536046778,"[0.02, 0.59]",0.5380189980317067,"[0.31, 0.70]","15 [6, 166]"
+fusion_baseline_diverse,astar_lmcut,61,0.284087748888336,"[0.05, 0.51]",0.29093748929021485,"[0.07, 0.49]","5 [4, 10]"
+fusion_baseline_diverse,lazy_gbfs_ff,61,0.3729778257157695,"[0.14, 0.59]",0.44874916750084215,"[0.22, 0.64]","5 [3, 10]"
+fusion_baseline_diverse,lama_first,61,0.38712121113547937,"[0.15, 0.61]",0.4656532379361292,"[0.24, 0.65]","5 [3, 9]"
+fusion_certified,astar_blind,30,0.9768429614986048,"[0.94, 0.99]",0.9554962408339995,"[0.88, 0.98]","2812 [414, 12862]"
+fusion_certified,astar_lmcut,30,0.9552441998698461,"[0.89, 0.98]",0.9376947272646656,"[0.85, 0.97]","58 [26, 90]"
+fusion_certified,lazy_gbfs_ff,30,0.9873023924874891,"[0.95, 1.00]",0.9858637822207272,"[0.95, 1.00]","36 [20, 62]"
+fusion_certified,lama_first,30,0.9812876892841582,"[0.94, 0.99]",0.9789626244361855,"[0.93, 0.99]","39 [21, 75]"
+fusion_constrained,astar_blind,41,0.38979414406678636,"[0.06, 0.65]",0.36598242794793684,"[0.04, 0.63]","38076 [1858, 2.47e+05]"
+fusion_constrained,astar_lmcut,52,0.7073232942230911,"[0.51, 0.84]",-0.10306811383642424,"[-0.37, 0.19]","20 [12, 210]"
+fusion_constrained,lazy_gbfs_ff,53,0.7417582950718093,"[0.56, 0.86]",0.014380067741009068,"[-0.28, 0.29]","17 [11, 30]"
+fusion_constrained,lama_first,53,0.7200540189946601,"[0.53, 0.84]",-0.04915021854159644,"[-0.33, 0.23]","18 [11, 32]"
+fusion_coupled,astar_blind,18,0.48957831951865377,"[-0.07, 0.85]",0.5537752750690217,"[0.03, 0.82]","49 [10, 279]"
+fusion_coupled,astar_lmcut,21,0.5182838663941244,"[0.05, 0.89]",0.04929172300518025,"[-0.46, 0.62]","5 [4, 6]"
+fusion_coupled,lazy_gbfs_ff,21,0.3756395589521429,"[-0.11, 0.80]",0.13595360197258657,"[-0.41, 0.73]","5 [4, 6]"
+fusion_coupled,lama_first,21,0.3528502171847996,"[-0.11, 0.75]",0.11744805136014176,"[-0.42, 0.71]","5 [4, 7]"
+hardness / astar_blind,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+hardness,astar_lmcut,85,-0.07603248784881536,"[-0.31, 0.17]",0.015901746336049693,"[-0.11, 0.19]","61 [37, 587]"
+hardness,lazy_gbfs_ff,144,0.06857146713552707,"[-0.07, 0.22]",0.3276721702314461,"[0.17, 0.49]","286 [76, 1499]"
+hardness,lama_first,135,0.14529672355409978,"[-7.16e-03, 0.31]",0.38553989436405434,"[0.21, 0.58]","210 [55, 986]"
+reference_corpus / astar_blind,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_corpus / astar_lmcut,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_corpus / lazy_gbfs_ff,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_corpus / lama_first,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_parents / astar_blind,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_parents / astar_lmcut,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_parents / lazy_gbfs_ff,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+reference_parents / lama_first,not available: fewer than 3 solved tasks with a certified optimal cost (n=0),,,,,,
+universal_all,astar_blind,120,0.5195440004847744,"[0.34, 0.67]",0.5717430815701888,"[0.41, 0.70]","46 [10, 205]"
+universal_all,astar_lmcut,102,0.4157012930474494,"[0.20, 0.60]",0.4446009088552224,"[0.25, 0.61]","6 [4, 16]"
+universal_all,lazy_gbfs_ff,120,0.40321043165601866,"[0.21, 0.59]",0.46111974150864454,"[0.29, 0.62]","5 [3, 13]"
+universal_all,lama_first,120,0.4056107014679829,"[0.21, 0.59]",0.45732994422386136,"[0.29, 0.61]","5 [3, 13]"

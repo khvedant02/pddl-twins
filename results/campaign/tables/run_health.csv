@@ -1,0 +1,4 @@
+limit s,runs,solved,timeout,memory_out,unsupported,error,other,invalid plans,unvalidated,watchdog overshoot MB median [max],suspended runs,peak memory MB median [IQR]
+10,8316,4446,3506,91,273,0,0,0,0,41 [55],0,"17 [10, 61]"
+60,607,99,499,9,0,0,0,0,0,2 [254],6,"384 [85, 1363]"
+300,182,22,85,75,0,0,0,0,0,6.40e-01 [460],14,"2286 [421, 4096]"

@@ -1,0 +1,47 @@
+set,heuristic,n,relative error (h*-h)/h* median [IQR],h/h* median [IQR],h = h*,h* source,probe failures
+expressivity,not available: no measured tasks,,,,,,
+fusion_baseline_default,add,10,inadmissible,"1.000 [1.000, 1.000]",10,certificate,0
+fusion_baseline_default,blind,10,"0.000 [0.000, 0.500]","1.000 [0.500, 1.000]",7,certificate,0
+fusion_baseline_default,ff,10,inadmissible,"1.000 [1.000, 1.000]",10,certificate,0
+fusion_baseline_default,hmax,10,"0.000 [0.000, 0.500]","1.000 [0.500, 1.000]",7,certificate,0
+fusion_baseline_default,lmcut,10,"0.000 [0.000, 0.000]","1.000 [1.000, 1.000]",10,certificate,0
+fusion_baseline_diverse,add,61,inadmissible,"1.286 [1.000, 1.833]",23,certificate,0
+fusion_baseline_diverse,blind,61,"0.824 [0.667, 0.988]","0.176 [0.012, 0.333]",5,certificate,0
+fusion_baseline_diverse,ff,61,inadmissible,"1.000 [1.000, 1.125]",31,certificate,0
+fusion_baseline_diverse,hmax,61,"0.429 [0.300, 0.667]","0.571 [0.333, 0.700]",6,certificate,0
+fusion_baseline_diverse,lmcut,61,"0.000 [0.000, 0.000]","1.000 [1.000, 1.000]",47,certificate,0
+fusion_certified,add,30,inadmissible,"4.573 [3.679, 8.676]",0,certificate,0
+fusion_certified,blind,30,"0.968 [0.930, 0.982]","0.032 [0.018, 0.070]",0,certificate,0
+fusion_certified,ff,30,inadmissible,"0.940 [0.909, 0.971]",0,certificate,0
+fusion_certified,hmax,30,"0.253 [0.118, 0.493]","0.747 [0.507, 0.882]",0,certificate,0
+fusion_certified,lmcut,30,"0.060 [0.029, 0.091]","0.940 [0.909, 0.971]",0,certificate,0
+fusion_constrained,add,53,inadmissible,"1.857 [1.500, 2.375]",1,certificate,0
+fusion_constrained,blind,53,"0.889 [0.833, 0.917]","0.111 [0.083, 0.167]",0,certificate,0
+fusion_constrained,ff,53,inadmissible,"1.182 [1.000, 1.429]",11,certificate,0
+fusion_constrained,hmax,53,"0.500 [0.400, 0.583]","0.500 [0.417, 0.600]",1,certificate,0
+fusion_constrained,lmcut,53,"0.091 [0.000, 0.167]","0.909 [0.833, 1.000]",23,certificate,10
+fusion_coupled,add,21,inadmissible,"1.677 [1.250, 2.000]",1,certificate,0
+fusion_coupled,blind,21,"0.978 [0.962, 1.000]","0.022 [0.000, 0.038]",0,certificate,0
+fusion_coupled,ff,21,inadmissible,"1.000 [1.000, 1.217]",10,certificate,0
+fusion_coupled,hmax,21,"0.154 [0.024, 0.333]","0.846 [0.667, 0.976]",1,certificate,0
+fusion_coupled,lmcut,21,"0.000 [0.000, 0.000]","1.000 [1.000, 1.000]",17,certificate,0
+hardness,add,288,inadmissible,"4.600 [4.417, 5.000]",0,certificate,0
+hardness,blind,288,"0.974 [0.965, 0.979]","0.026 [0.021, 0.035]",0,certificate,0
+hardness,ff,288,inadmissible,"1.250 [1.000, 1.300]",96,certificate,0
+hardness,hmax,288,"0.935 [0.912, 0.950]","0.065 [0.050, 0.087]",0,certificate,0
+hardness,lmcut,288,"0.000 [0.000, 0.000]","1.000 [1.000, 1.000]",288,certificate,0
+reference_corpus / add,not available: no task with both a probe value and a certified optimal cost (probe failures 6),,,,,,
+reference_corpus / blind,not available: no task with both a probe value and a certified optimal cost (probe failures 6),,,,,,
+reference_corpus / ff,not available: no task with both a probe value and a certified optimal cost (probe failures 6),,,,,,
+reference_corpus / hmax,not available: no task with both a probe value and a certified optimal cost (probe failures 6),,,,,,
+reference_corpus / lmcut,not available: no task with both a probe value and a certified optimal cost (probe failures 27),,,,,,
+reference_parents / add,not available: no task with both a probe value and a certified optimal cost (probe failures 7),,,,,,
+reference_parents / blind,not available: no task with both a probe value and a certified optimal cost (probe failures 7),,,,,,
+reference_parents / ff,not available: no task with both a probe value and a certified optimal cost (probe failures 7),,,,,,
+reference_parents / hmax,not available: no task with both a probe value and a certified optimal cost (probe failures 7),,,,,,
+reference_parents / lmcut,not available: no task with both a probe value and a certified optimal cost (probe failures 34),,,,,,
+universal_all,add,120,inadmissible,"1.354 [1.000, 2.102]",32,certificate,0
+universal_all,blind,120,"0.800 [0.750, 0.942]","0.200 [0.058, 0.250]",1,certificate,0
+universal_all,ff,120,inadmissible,"1.000 [1.000, 1.188]",59,certificate,0
+universal_all,hmax,120,"0.433 [0.000, 0.500]","0.567 [0.500, 1.000]",31,certificate,0
+universal_all,lmcut,102,"0.000 [0.000, 0.250]","1.000 [0.750, 1.000]",64,certificate,18

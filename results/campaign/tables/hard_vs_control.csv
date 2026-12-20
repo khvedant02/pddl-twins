@@ -1,0 +1,59 @@
+control,config,limit s,pairs,both solved,hard only,control only,neither,McNemar exact p,sign test: hard more expansions / fewer / ties,sign p,median expansion ratio hard/control [IQR]
+compatible,astar_blind,10,96,0,0,0,96,,0 / 0 / 0,,-
+compatible,astar_blind,60,12,0,0,0,12,,0 / 0 / 0,,-
+compatible,astar_blind,300,6,0,0,0,6,,0 / 0 / 0,,-
+compatible,astar_lmcut,10,96,17,0,31,48,9.313225746154785e-10,15 / 0 / 2,6.103515625e-05,"24.84 [14.20, 98.96]"
+compatible,astar_lmcut,60,12,3,0,3,6,0.25,3 / 0 / 0,0.25,"72.95 [44.81, 376.01]"
+compatible,astar_lmcut,300,6,2,0,2,2,0.5,2 / 0 / 0,0.5,"8.87 [4.96, 12.77]"
+compatible,lazy_gbfs_ff,10,96,23,0,73,0,2.117582368135751e-22,20 / 3 / 0,0.00048828125,"16.00 [3.60, 66.98]"
+compatible,lazy_gbfs_ff,60,12,5,0,7,0,0.015625,5 / 0 / 0,0.0625,"1141.40 [25.41, 5023.62]"
+compatible,lazy_gbfs_ff,300,6,2,0,4,0,0.125,2 / 0 / 0,0.5,"3082.51 [2111.95, 4053.06]"
+compatible,eager_gbfs_add,10,96,5,2,7,82,0.1796875,0 / 5 / 0,0.0625,"0.12 [0.12, 0.15]"
+compatible,eager_gbfs_add,60,12,0,0,2,10,0.5,0 / 0 / 0,,-
+compatible,eager_gbfs_add,300,6,0,0,1,5,1.0,0 / 0 / 0,,-
+compatible,lama_first,10,96,22,0,74,0,1.0587911840678754e-22,18 / 4 / 0,0.004343509674072266,"12.00 [1.18, 43.93]"
+compatible,lama_first,60,12,4,0,8,0,0.0078125,3 / 1 / 0,0.625,"9.70 [1.21, 25.02]"
+compatible,lama_first,300,6,2,0,4,0,0.125,2 / 0 / 0,0.5,"9.70 [5.49, 13.90]"
+compatible,astar_ms,10,96,0,0,0,96,,0 / 0 / 0,,-
+compatible,astar_ms,60,12,0,0,0,12,,0 / 0 / 0,,-
+compatible,astar_ms,300,6,0,0,0,6,,0 / 0 / 0,,-
+compatible,astar_cegar,10,96,2,0,5,89,0.0625,2 / 0 / 0,0.5,"267.08 [173.22, 360.94]"
+compatible,astar_cegar,60,12,1,0,0,11,,1 / 0 / 0,1.0,"2284.28 [2284.28, 2284.28]"
+compatible,astar_cegar,300,6,0,0,0,6,,0 / 0 / 0,,-
+compatible,astar_ipdb,10,96,0,0,0,96,,0 / 0 / 0,,-
+compatible,astar_ipdb,60,12,0,0,0,12,,0 / 0 / 0,,-
+compatible,astar_lm_uniform,10,96,0,0,0,96,,0 / 0 / 0,,-
+compatible,astar_lm_uniform,60,12,0,2,0,10,0.5,0 / 0 / 0,,-
+compatible,astar_lmcut_sss,10,96,38,0,22,36,4.76837158203125e-07,33 / 0 / 5,2.3283064365386963e-10,"7.37 [3.02, 25.99]"
+compatible,astar_lmcut_sss,60,12,5,0,3,4,0.25,5 / 0 / 0,0.0625,"12.84 [3.84, 21.28]"
+compatible,lazy_gbfs_lmcount,10,96,0,0,0,96,,0 / 0 / 0,,-
+compatible,lazy_gbfs_lmcount,60,12,0,0,4,8,0.125,0 / 0 / 0,,-
+decoupled,astar_blind,10,96,0,0,0,96,,0 / 0 / 0,,-
+decoupled,astar_blind,60,12,0,0,0,12,,0 / 0 / 0,,-
+decoupled,astar_blind,300,6,0,0,0,6,,0 / 0 / 0,,-
+decoupled,astar_lmcut,10,96,14,3,3,76,1.0,10 / 4 / 0,0.1795654296875,"1.44 [0.63, 12.81]"
+decoupled,astar_lmcut,60,12,3,0,1,8,1.0,3 / 0 / 0,0.25,"13.03 [7.22, 42.99]"
+decoupled,astar_lmcut,300,6,2,0,0,4,,2 / 0 / 0,0.5,"7.20 [4.28, 10.11]"
+decoupled,lazy_gbfs_ff,10,96,14,9,9,64,1.0,10 / 4 / 0,0.1795654296875,"8.29 [1.00, 34.82]"
+decoupled,lazy_gbfs_ff,60,12,3,2,1,6,1.0,2 / 1 / 0,1.0,"951.17 [475.91, 4217.13]"
+decoupled,lazy_gbfs_ff,300,6,2,0,0,4,,2 / 0 / 0,0.5,"4217.13 [2584.15, 5850.11]"
+decoupled,eager_gbfs_add,10,96,5,2,6,83,0.2890625,5 / 0 / 0,0.0625,"35.68 [1.98, 88.80]"
+decoupled,eager_gbfs_add,60,12,0,0,1,11,1.0,0 / 0 / 0,,-
+decoupled,eager_gbfs_add,300,6,0,0,1,5,1.0,0 / 0 / 0,,-
+decoupled,lama_first,10,96,13,9,4,70,0.266845703125,10 / 3 / 0,0.09228515625,"2.34 [1.11, 9.26]"
+decoupled,lama_first,60,12,3,1,1,7,1.0,3 / 0 / 0,0.25,"13.58 [7.55, 27.62]"
+decoupled,lama_first,300,6,2,0,0,4,,2 / 0 / 0,0.5,"7.55 [4.54, 10.57]"
+decoupled,astar_ms,10,96,0,0,0,96,,0 / 0 / 0,,-
+decoupled,astar_ms,60,12,0,0,1,11,1.0,0 / 0 / 0,,-
+decoupled,astar_ms,300,6,0,0,1,5,1.0,0 / 0 / 0,,-
+decoupled,astar_cegar,10,96,0,2,0,94,0.5,0 / 0 / 0,,-
+decoupled,astar_cegar,60,12,0,1,0,11,1.0,0 / 0 / 0,,-
+decoupled,astar_cegar,300,6,0,0,0,6,,0 / 0 / 0,,-
+decoupled,astar_ipdb,10,96,0,0,0,96,,0 / 0 / 0,,-
+decoupled,astar_ipdb,60,12,0,0,0,12,,0 / 0 / 0,,-
+decoupled,astar_lm_uniform,10,96,0,0,4,92,0.125,0 / 0 / 0,,-
+decoupled,astar_lm_uniform,60,12,2,0,0,10,,2 / 0 / 0,0.5,"1.77 [1.62, 1.91]"
+decoupled,astar_lmcut_sss,10,96,38,0,18,40,7.62939453125e-06,31 / 6 / 1,4.12575900554657e-05,"4.55 [1.74, 9.22]"
+decoupled,astar_lmcut_sss,60,12,5,0,3,4,0.25,5 / 0 / 0,0.0625,"6.86 [3.00, 13.64]"
+decoupled,lazy_gbfs_lmcount,10,96,0,0,0,96,,0 / 0 / 0,,-
+decoupled,lazy_gbfs_lmcount,60,12,0,0,0,12,,0 / 0 / 0,,-

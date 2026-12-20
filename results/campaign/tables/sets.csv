@@ -1,0 +1,11 @@
+set,kind,tasks,measured,families,validated,certified optimal,cost median [IQR],cost min-max,<8,A,B,C,D,>127
+expressivity,command,0,0,0,0/0,0/0,-,-,0,0,0,0,0,0
+fusion_baseline_default,collection,10,10,4,10/10,10/10,"3.5 [1.0, 46.2]",1-60,7,0,0,3,0,0
+fusion_baseline_diverse,collection,66,66,22,66/66,61/66,"6 [3.0, 17.0]",3-8071,34,11,3,5,4,4
+fusion_certified,collection,40,30,3,40/40,40/40,"32.5 [17.2, 62.5]",9-116,0,10,10,10,10,0
+fusion_constrained,collection,69,69,23,69/69,53/69,"9 [6.0, 12.0]",3-42,22,25,4,2,0,0
+fusion_coupled,collection,21,21,7,21/21,21/21,"26 [4.0, 46.0]",3-11077,7,3,2,6,0,3
+hardness,command,288,288,2,288/288,288/288,"38.0 [28.5, 48.5]",20-60,0,0,108,180,0,0
+reference_corpus,reference,377,120,63,n/a (benchmark),0/377,-,-,0,0,0,0,0,0
+reference_parents,reference,377,150,63,n/a (benchmark),0/377,-,-,0,0,0,0,0,0
+universal_all,universal,497,120,63,497/497,497/497,"4 [3.0, 8.0]",2-431050,333,100,22,11,14,17
