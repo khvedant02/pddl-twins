@@ -3,8 +3,8 @@
 Planning tasks that look the same but differ in difficulty, together with the records needed to check
 the results of the paper
 
-> Vedant Khandelwal and Amit Sheth. *Same Optimal Length, Different Difficulty: Matched Planning Tasks
-> and Weisfeiler–Leman Limits for Learned Heuristics.* 2026. (arXiv link to be added.)
+> Vedant Khandelwal and Amit Sheth. *Plan Length Is Not Difficulty: Matched Planning Tasks and
+> Weisfeiler–Leman Limits for Learned Heuristics.* 2026. (arXiv link to be added.)
 
 ## The idea in one paragraph
 
@@ -113,9 +113,9 @@ optimal length, and the `uid` that the run records use.
 ## Citation
 
 ```
-@misc{khandelwal2026samelength,
+@misc{khandelwal2026planlength,
   author = {Vedant Khandelwal and Amit Sheth},
-  title  = {Same Optimal Length, Different Difficulty: Matched Planning Tasks and
+  title  = {Plan Length Is Not Difficulty: Matched Planning Tasks and
             {Weisfeiler--Leman} Limits for Learned Heuristics},
   year   = {2026},
   note   = {arXiv preprint, link to be added}

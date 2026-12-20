@@ -1,7 +1,7 @@
 Copyright (c) 2026 Vedant Khandelwal and Amit Sheth. All rights reserved.
 
-This repository accompanies the paper "Same Optimal Length, Different Difficulty: Matched Planning
-Tasks and Weisfeiler-Leman Limits for Learned Heuristics".
+This repository accompanies the paper "Plan Length Is Not Difficulty: Matched Planning Tasks and
+Weisfeiler-Leman Limits for Learned Heuristics".
 
 You may view, download and run the contents of this repository for the sole purpose of checking the
 results reported in that paper, and you may quote small parts of it in scholarly discussion of the
