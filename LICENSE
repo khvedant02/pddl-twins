@@ -1,0 +1,15 @@
+Copyright (c) 2026 Vedant Khandelwal and Amit Sheth. All rights reserved.
+
+This repository accompanies the paper "Same Optimal Length, Different Difficulty: Matched Planning
+Tasks and Weisfeiler-Leman Limits for Learned Heuristics".
+
+You may view, download and run the contents of this repository for the sole purpose of checking the
+results reported in that paper, and you may quote small parts of it in scholarly discussion of the
+paper with a citation. Any other use, including redistribution, modification, inclusion in other
+benchmarks or software, and training or evaluating systems on these tasks, requires prior written
+permission from the authors.
+
+A fuller release under an open licence is planned.
+
+THE CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL
+THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE CONTENTS.
