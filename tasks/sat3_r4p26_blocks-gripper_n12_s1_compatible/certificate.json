@@ -1,0 +1,1184 @@
+{
+ "action_renames_second_parent": {},
+ "adapter_notes": {
+  "blocks": "one hand; unit k stacks block t_k on one of two clear table blocks",
+  "gripper": "NON-STANDARD: one robot-position token (at-robby atom) per unit, two shared grippers; unit k delivers its ball to one of two rooms"
+ },
+ "control_of": "sat3_r4p26_blocks-gripper_n12_s1_hard",
+ "counts": {
+  "allocations": 12,
+  "demands": 51,
+  "goal_literals": 72,
+  "ground_actions": 1440,
+  "init_literals": 89,
+  "native_fluents": 594,
+  "native_operators": 1440,
+  "objects": 44
+ },
+ "cross_fraction_requested": null,
+ "demand": {
+  "clauses": [
+   [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     4,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     5,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     7,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ]
+  ],
+  "cross_fraction_actual": 0.8235294117647058,
+  "cross_fraction_requested": null,
+  "cross_parent_demands": 42,
+  "demands": 51,
+  "planting": "naive-uniform-over-satisfying-sign-patterns",
+  "ratio": 4.26,
+  "type": "sat3"
+ },
+ "demand_type": "sat3",
+ "domain_sha256": "7b319e7470f5055f9ee61654d839f76dba4a7e2dd897cdbf53778e57e3813004",
+ "exact_cost": 30,
+ "intervention": "either option fulfils every demand mentioning its unit",
+ "lower_bound": 30,
+ "matching": {
+  "actions_differing_only_in_allocation_literals": 36,
+  "exact_cost": 30,
+  "ground_actions": 1440,
+  "matched": true,
+  "native_fluents": 594,
+  "native_operators": 1440,
+  "objects": 44,
+  "problem_byte_identical": true,
+  "problem_sha256": "e0615c697b0dfaa7da4d8a2f128d0d4aba167fa5ef9ad4740c79b68d4d5f169b",
+  "source_dynamics_identical": true
+ },
+ "n": 12,
+ "parents": [
+  "blocks",
+  "gripper"
+ ],
+ "planted_allocation": [
+  1,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  1,
+  1
+ ],
+ "predicate_renames_second_parent": {},
+ "problem_sha256": "e0615c697b0dfaa7da4d8a2f128d0d4aba167fa5ef9ad4740c79b68d4d5f169b",
+ "requirements": [
+  {
+   "atoms": [
+    "(alloc_done0)"
+   ],
+   "id": "u0.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t0)"
+   ],
+   "id": "u0.r0",
+   "of": "u0.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done1)"
+   ],
+   "id": "u1.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t1)"
+   ],
+   "id": "u1.r0",
+   "of": "u1.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done2)"
+   ],
+   "id": "u2.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t2)"
+   ],
+   "id": "u2.r0",
+   "of": "u2.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done3)"
+   ],
+   "id": "u3.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t3)"
+   ],
+   "id": "u3.r0",
+   "of": "u3.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done4)"
+   ],
+   "id": "u4.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t4)"
+   ],
+   "id": "u4.r0",
+   "of": "u4.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done5)"
+   ],
+   "id": "u5.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t5)"
+   ],
+   "id": "u5.r0",
+   "of": "u5.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done6)"
+   ],
+   "id": "u6.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball0 gr_left)",
+    "(carry gr_ball0 gr_right)"
+   ],
+   "id": "u6.r0",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d0_0)",
+    "(at-robby gr_d0_1)"
+   ],
+   "id": "u6.r1",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done7)"
+   ],
+   "id": "u7.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball1 gr_left)",
+    "(carry gr_ball1 gr_right)"
+   ],
+   "id": "u7.r0",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d1_0)",
+    "(at-robby gr_d1_1)"
+   ],
+   "id": "u7.r1",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done8)"
+   ],
+   "id": "u8.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball2 gr_left)",
+    "(carry gr_ball2 gr_right)"
+   ],
+   "id": "u8.r0",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d2_0)",
+    "(at-robby gr_d2_1)"
+   ],
+   "id": "u8.r1",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done9)"
+   ],
+   "id": "u9.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball3 gr_left)",
+    "(carry gr_ball3 gr_right)"
+   ],
+   "id": "u9.r0",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d3_0)",
+    "(at-robby gr_d3_1)"
+   ],
+   "id": "u9.r1",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done10)"
+   ],
+   "id": "u10.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball4 gr_left)",
+    "(carry gr_ball4 gr_right)"
+   ],
+   "id": "u10.r0",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d4_0)",
+    "(at-robby gr_d4_1)"
+   ],
+   "id": "u10.r1",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done11)"
+   ],
+   "id": "u11.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball5 gr_left)",
+    "(carry gr_ball5 gr_right)"
+   ],
+   "id": "u11.r0",
+   "of": "u11.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d5_0)",
+    "(at-robby gr_d5_1)"
+   ],
+   "id": "u11.r1",
+   "of": "u11.done"
+  }
+ ],
+ "sat_ratio": 4.26,
+ "satisfying_allocations": 4096,
+ "schema": "pddl-twins-certificate-v1",
+ "seed": 1,
+ "structural_lower_bound": {
+  "achiever_actions": 582,
+  "ground_actions_checked": 1440,
+  "lower_bound": 30,
+  "requirements": 30,
+  "roots": 12
+ },
+ "task": "sat3_r4p26_blocks-gripper_n12_s1_compatible",
+ "units": [
+  {
+   "options": [
+    [
+     "g1008_stack"
+    ],
+    [
+     "g1009_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1028_stack"
+    ],
+    [
+     "g1029_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1048_stack"
+    ],
+    [
+     "g1049_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1068_stack"
+    ],
+    [
+     "g1069_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1088_stack"
+    ],
+    [
+     "g1089_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1108_stack"
+    ],
+    [
+     "g1109_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g0000_drop",
+     "g0001_drop"
+    ],
+    [
+     "g0002_drop",
+     "g0003_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0040_drop",
+     "g0041_drop"
+    ],
+    [
+     "g0042_drop",
+     "g0043_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0080_drop",
+     "g0081_drop"
+    ],
+    [
+     "g0082_drop",
+     "g0083_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0120_drop",
+     "g0121_drop"
+    ],
+    [
+     "g0122_drop",
+     "g0123_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0160_drop",
+     "g0161_drop"
+    ],
+    [
+     "g0162_drop",
+     "g0163_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0200_drop",
+     "g0201_drop"
+    ],
+    [
+     "g0202_drop",
+     "g0203_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  }
+ ],
+ "units_per_parent": [
+  6,
+  6
+ ],
+ "upper_bound": 30,
+ "variant": "compatible",
+ "witness_file": "witness.plan",
+ "witness_sha256": "01880efbce3e91db507dee35f29c6107897ce222a80f6d27996910ebc1d1c026"
+}

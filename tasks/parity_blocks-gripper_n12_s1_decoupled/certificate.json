@@ -1,0 +1,1240 @@
+{
+ "action_renames_second_parent": {},
+ "adapter_notes": {
+  "blocks": "one hand; unit k stacks block t_k on one of two clear table blocks",
+  "gripper": "NON-STANDARD: one robot-position token (at-robby atom) per unit, two shared grippers; unit k delivers its ball to one of two rooms"
+ },
+ "control_of": "parity_blocks-gripper_n12_s1_hard",
+ "counts": {
+  "allocations": 12,
+  "demands": 48,
+  "goal_literals": 69,
+  "ground_actions": 1440,
+  "init_literals": 89,
+  "native_fluents": 591,
+  "native_operators": 1440,
+  "objects": 44
+ },
+ "cross_fraction_requested": 0.0,
+ "demand": {
+  "clauses": [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ]
+  ],
+  "cross_fraction_actual": 0.0,
+  "cross_fraction_requested": 0.0,
+  "cross_parent_demands": 0,
+  "demands": 48,
+  "equations": [
+   {
+    "rhs": 0,
+    "units": [
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     7,
+     9,
+     10
+    ]
+   },
+   {
+    "rhs": 1,
+    "units": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "rhs": 1,
+    "units": [
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "rhs": 1,
+    "units": [
+     7,
+     8,
+     11
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     6,
+     10,
+     11
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "rhs": 0,
+    "units": [
+     6,
+     9,
+     11
+    ]
+   }
+  ],
+  "rank": 12,
+  "solutions": 1,
+  "type": "parity"
+ },
+ "demand_type": "parity",
+ "domain_sha256": "62685f01e18d0cbedc93ae77f89e85fe6adae7a6899df18a5bb69cdaa2dc816f",
+ "exact_cost": 30,
+ "intervention": "fresh same-size demands over single-parent decisions only",
+ "lower_bound": 30,
+ "matching": {
+  "actions_differing_only_in_allocation_literals": 36,
+  "exact_cost": 30,
+  "ground_actions": 1440,
+  "matched": true,
+  "native_fluents": 591,
+  "native_operators": 1440,
+  "objects": 44,
+  "problem_byte_identical": true,
+  "problem_sha256": "0e819f1cfab92e8a233ecc4b12be9ab4f46130bfb6df23dafb9e3843d3ef420f",
+  "source_dynamics_identical": true
+ },
+ "n": 12,
+ "parents": [
+  "blocks",
+  "gripper"
+ ],
+ "planted_allocation": [
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1
+ ],
+ "predicate_renames_second_parent": {},
+ "problem_sha256": "0e819f1cfab92e8a233ecc4b12be9ab4f46130bfb6df23dafb9e3843d3ef420f",
+ "requirements": [
+  {
+   "atoms": [
+    "(alloc_done0)"
+   ],
+   "id": "u0.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t0)"
+   ],
+   "id": "u0.r0",
+   "of": "u0.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done1)"
+   ],
+   "id": "u1.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t1)"
+   ],
+   "id": "u1.r0",
+   "of": "u1.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done2)"
+   ],
+   "id": "u2.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t2)"
+   ],
+   "id": "u2.r0",
+   "of": "u2.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done3)"
+   ],
+   "id": "u3.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t3)"
+   ],
+   "id": "u3.r0",
+   "of": "u3.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done4)"
+   ],
+   "id": "u4.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t4)"
+   ],
+   "id": "u4.r0",
+   "of": "u4.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done5)"
+   ],
+   "id": "u5.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t5)"
+   ],
+   "id": "u5.r0",
+   "of": "u5.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done6)"
+   ],
+   "id": "u6.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball0 gr_left)",
+    "(carry gr_ball0 gr_right)"
+   ],
+   "id": "u6.r0",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d0_0)",
+    "(at-robby gr_d0_1)"
+   ],
+   "id": "u6.r1",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done7)"
+   ],
+   "id": "u7.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball1 gr_left)",
+    "(carry gr_ball1 gr_right)"
+   ],
+   "id": "u7.r0",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d1_0)",
+    "(at-robby gr_d1_1)"
+   ],
+   "id": "u7.r1",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done8)"
+   ],
+   "id": "u8.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball2 gr_left)",
+    "(carry gr_ball2 gr_right)"
+   ],
+   "id": "u8.r0",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d2_0)",
+    "(at-robby gr_d2_1)"
+   ],
+   "id": "u8.r1",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done9)"
+   ],
+   "id": "u9.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball3 gr_left)",
+    "(carry gr_ball3 gr_right)"
+   ],
+   "id": "u9.r0",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d3_0)",
+    "(at-robby gr_d3_1)"
+   ],
+   "id": "u9.r1",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done10)"
+   ],
+   "id": "u10.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball4 gr_left)",
+    "(carry gr_ball4 gr_right)"
+   ],
+   "id": "u10.r0",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d4_0)",
+    "(at-robby gr_d4_1)"
+   ],
+   "id": "u10.r1",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done11)"
+   ],
+   "id": "u11.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(carry gr_ball5 gr_left)",
+    "(carry gr_ball5 gr_right)"
+   ],
+   "id": "u11.r0",
+   "of": "u11.done"
+  },
+  {
+   "atoms": [
+    "(at-robby gr_d5_0)",
+    "(at-robby gr_d5_1)"
+   ],
+   "id": "u11.r1",
+   "of": "u11.done"
+  }
+ ],
+ "sat_ratio": null,
+ "satisfying_allocations": 1,
+ "schema": "pddl-twins-certificate-v1",
+ "seed": 1,
+ "structural_lower_bound": {
+  "achiever_actions": 582,
+  "ground_actions_checked": 1440,
+  "lower_bound": 30,
+  "requirements": 30,
+  "roots": 12
+ },
+ "task": "parity_blocks-gripper_n12_s1_decoupled",
+ "units": [
+  {
+   "options": [
+    [
+     "g1008_stack"
+    ],
+    [
+     "g1009_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1028_stack"
+    ],
+    [
+     "g1029_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1048_stack"
+    ],
+    [
+     "g1049_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1068_stack"
+    ],
+    [
+     "g1069_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1088_stack"
+    ],
+    [
+     "g1089_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g1108_stack"
+    ],
+    [
+     "g1109_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g0000_drop",
+     "g0001_drop"
+    ],
+    [
+     "g0002_drop",
+     "g0003_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0040_drop",
+     "g0041_drop"
+    ],
+    [
+     "g0042_drop",
+     "g0043_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0080_drop",
+     "g0081_drop"
+    ],
+    [
+     "g0082_drop",
+     "g0083_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0120_drop",
+     "g0121_drop"
+    ],
+    [
+     "g0122_drop",
+     "g0123_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0160_drop",
+     "g0161_drop"
+    ],
+    [
+     "g0162_drop",
+     "g0163_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g0200_drop",
+     "g0201_drop"
+    ],
+    [
+     "g0202_drop",
+     "g0203_drop"
+    ]
+   ],
+   "parent": "gripper",
+   "side": 1
+  }
+ ],
+ "units_per_parent": [
+  6,
+  6
+ ],
+ "upper_bound": 30,
+ "variant": "decoupled",
+ "witness_file": "witness.plan",
+ "witness_sha256": "67b5cadbc537a49194a3f26115f6fa9368bcaf4e59628ff5ab0f9d50b18d4b20"
+}

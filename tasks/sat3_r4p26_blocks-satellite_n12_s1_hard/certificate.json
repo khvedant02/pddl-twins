@@ -1,0 +1,1196 @@
+{
+ "action_renames_second_parent": {},
+ "adapter_notes": {
+  "blocks": "one hand; unit k stacks block t_k on one of two clear table blocks",
+  "satellite": "one satellite/instrument/mode per unit; unit k images target0 or target1"
+ },
+ "control_of": null,
+ "counts": {
+  "allocations": 12,
+  "demands": 51,
+  "goal_literals": 76,
+  "ground_actions": 774,
+  "init_literals": 100,
+  "native_fluents": 508,
+  "native_operators": 774,
+  "objects": 39
+ },
+ "cross_fraction_requested": null,
+ "demand": {
+  "clauses": [
+   [
+    [
+     3,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     7,
+     1
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     5,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     5,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ]
+  ],
+  "cross_fraction_actual": 0.8235294117647058,
+  "cross_fraction_requested": null,
+  "cross_parent_demands": 42,
+  "demands": 51,
+  "planting": "naive-uniform-over-satisfying-sign-patterns",
+  "ratio": 4.26,
+  "type": "sat3"
+ },
+ "demand_type": "sat3",
+ "domain_sha256": "93b20849207cc8cb4ddc0764fbc2e68c8e7f6f8e9eb37fe4f03ce71507aefbb2",
+ "exact_cost": 36,
+ "intervention": "options fulfil only the demands their value satisfies; one option per unit",
+ "lower_bound": 36,
+ "n": 12,
+ "parents": [
+  "blocks",
+  "satellite"
+ ],
+ "planted_allocation": [
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1,
+  0,
+  0,
+  1,
+  0
+ ],
+ "predicate_renames_second_parent": {},
+ "problem_sha256": "d60ff37cf18ba29686b3c66d50179aa981d10e9f7dc220cf77841fee77b2b858",
+ "requirements": [
+  {
+   "atoms": [
+    "(alloc_done0)"
+   ],
+   "id": "u0.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t0)"
+   ],
+   "id": "u0.r0",
+   "of": "u0.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done1)"
+   ],
+   "id": "u1.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t1)"
+   ],
+   "id": "u1.r0",
+   "of": "u1.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done2)"
+   ],
+   "id": "u2.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t2)"
+   ],
+   "id": "u2.r0",
+   "of": "u2.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done3)"
+   ],
+   "id": "u3.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t3)"
+   ],
+   "id": "u3.r0",
+   "of": "u3.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done4)"
+   ],
+   "id": "u4.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t4)"
+   ],
+   "id": "u4.r0",
+   "of": "u4.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done5)"
+   ],
+   "id": "u5.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(holding bk_t5)"
+   ],
+   "id": "u5.r0",
+   "of": "u5.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done6)"
+   ],
+   "id": "u6.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(power_on st_inst0)"
+   ],
+   "id": "u6.r0",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(calibrated st_inst0)"
+   ],
+   "id": "u6.r1",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(pointing st_sat0 st_target0)",
+    "(pointing st_sat0 st_target1)"
+   ],
+   "id": "u6.r2",
+   "of": "u6.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done7)"
+   ],
+   "id": "u7.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(power_on st_inst1)"
+   ],
+   "id": "u7.r0",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(calibrated st_inst1)"
+   ],
+   "id": "u7.r1",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(pointing st_sat1 st_target0)",
+    "(pointing st_sat1 st_target1)"
+   ],
+   "id": "u7.r2",
+   "of": "u7.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done8)"
+   ],
+   "id": "u8.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(power_on st_inst2)"
+   ],
+   "id": "u8.r0",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(calibrated st_inst2)"
+   ],
+   "id": "u8.r1",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(pointing st_sat2 st_target0)",
+    "(pointing st_sat2 st_target1)"
+   ],
+   "id": "u8.r2",
+   "of": "u8.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done9)"
+   ],
+   "id": "u9.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(power_on st_inst3)"
+   ],
+   "id": "u9.r0",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(calibrated st_inst3)"
+   ],
+   "id": "u9.r1",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(pointing st_sat3 st_target0)",
+    "(pointing st_sat3 st_target1)"
+   ],
+   "id": "u9.r2",
+   "of": "u9.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done10)"
+   ],
+   "id": "u10.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(power_on st_inst4)"
+   ],
+   "id": "u10.r0",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(calibrated st_inst4)"
+   ],
+   "id": "u10.r1",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(pointing st_sat4 st_target0)",
+    "(pointing st_sat4 st_target1)"
+   ],
+   "id": "u10.r2",
+   "of": "u10.done"
+  },
+  {
+   "atoms": [
+    "(alloc_done11)"
+   ],
+   "id": "u11.done",
+   "of": null
+  },
+  {
+   "atoms": [
+    "(power_on st_inst5)"
+   ],
+   "id": "u11.r0",
+   "of": "u11.done"
+  },
+  {
+   "atoms": [
+    "(calibrated st_inst5)"
+   ],
+   "id": "u11.r1",
+   "of": "u11.done"
+  },
+  {
+   "atoms": [
+    "(pointing st_sat5 st_target0)",
+    "(pointing st_sat5 st_target1)"
+   ],
+   "id": "u11.r2",
+   "of": "u11.done"
+  }
+ ],
+ "sat_ratio": 4.26,
+ "satisfying_allocations": 32,
+ "schema": "pddl-twins-certificate-v1",
+ "seed": 1,
+ "structural_lower_bound": {
+  "achiever_actions": 186,
+  "ground_actions_checked": 774,
+  "lower_bound": 36,
+  "requirements": 36,
+  "roots": 12
+ },
+ "task": "sat3_r4p26_blocks-satellite_n12_s1_hard",
+ "units": [
+  {
+   "options": [
+    [
+     "g258_stack"
+    ],
+    [
+     "g259_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g278_stack"
+    ],
+    [
+     "g279_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g298_stack"
+    ],
+    [
+     "g299_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g318_stack"
+    ],
+    [
+     "g319_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g338_stack"
+    ],
+    [
+     "g339_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g358_stack"
+    ],
+    [
+     "g359_stack"
+    ]
+   ],
+   "parent": "blocks",
+   "side": 0
+  },
+  {
+   "options": [
+    [
+     "g379_take_image"
+    ],
+    [
+     "g380_take_image"
+    ]
+   ],
+   "parent": "satellite",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g382_take_image"
+    ],
+    [
+     "g383_take_image"
+    ]
+   ],
+   "parent": "satellite",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g385_take_image"
+    ],
+    [
+     "g386_take_image"
+    ]
+   ],
+   "parent": "satellite",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g388_take_image"
+    ],
+    [
+     "g389_take_image"
+    ]
+   ],
+   "parent": "satellite",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g391_take_image"
+    ],
+    [
+     "g392_take_image"
+    ]
+   ],
+   "parent": "satellite",
+   "side": 1
+  },
+  {
+   "options": [
+    [
+     "g394_take_image"
+    ],
+    [
+     "g395_take_image"
+    ]
+   ],
+   "parent": "satellite",
+   "side": 1
+  }
+ ],
+ "units_per_parent": [
+  6,
+  6
+ ],
+ "upper_bound": 36,
+ "variant": "hard",
+ "witness_file": "witness.plan",
+ "witness_sha256": "297059cd3ee5f624db966aeb90c442736c53ef1be0aa86da1ca5a93a55d09f3e"
+}
