@@ -1,0 +1,685 @@
+{
+  "C8_vs_2C4": {
+    "fold_lengths": [
+      3,
+      4
+    ],
+    "unit_fold": {
+      "lmcut": [
+        3,
+        4
+      ],
+      "blind": [
+        3,
+        4
+      ],
+      "mas": [
+        3,
+        4
+      ]
+    },
+    "ilg": {
+      "vertices": 40,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 1,
+        "classes_per_graph": [
+          4,
+          4
+        ]
+      },
+      "fwl2": {
+        "status": "distinguished",
+        "first_distinguishing_round": 2,
+        "rounds": 5,
+        "classes_per_graph": [
+          109,
+          75
+        ]
+      }
+    },
+    "object": {
+      "vertices": 56,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 1,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 5,
+        "classes_per_graph": [
+          205,
+          132
+        ]
+      }
+    }
+  },
+  "C12_vs_3C4": {
+    "fold_lengths": [
+      4,
+      6
+    ],
+    "unit_fold": {
+      "lmcut": [
+        4,
+        6
+      ],
+      "blind": [
+        4,
+        6
+      ],
+      "mas": [
+        4,
+        6
+      ]
+    },
+    "ilg": {
+      "vertices": 60,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 1,
+        "classes_per_graph": [
+          4,
+          4
+        ]
+      },
+      "fwl2": {
+        "status": "distinguished",
+        "first_distinguishing_round": 2,
+        "rounds": 5,
+        "classes_per_graph": [
+          159,
+          75
+        ]
+      }
+    },
+    "object": {
+      "vertices": 84,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 1,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 6,
+        "classes_per_graph": [
+          303,
+          132
+        ]
+      }
+    }
+  },
+  "k3_static": {
+    "fold_lengths": [
+      4,
+      3
+    ],
+    "unit_fold": {
+      "lmcut": [
+        4,
+        3
+      ],
+      "blind": [
+        4,
+        3
+      ],
+      "mas": [
+        4,
+        3
+      ]
+    },
+    "ilg": {
+      "vertices": 36,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 5,
+        "classes_per_graph": [
+          87,
+          116
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 2,
+        "rounds": 5,
+        "joint_classes": 5854,
+        "orbits": [
+          1934,
+          3920
+        ]
+      }
+    },
+    "object": {
+      "vertices": 48,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          6,
+          6
+        ]
+      },
+      "fwl2": {
+        "status": "distinguished",
+        "first_distinguishing_round": 4,
+        "rounds": 6,
+        "classes_per_graph": [
+          140,
+          200
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 6,
+        "joint_classes": 13456,
+        "orbits": [
+          4208,
+          9248
+        ]
+      }
+    }
+  },
+  "k4_static": {
+    "fold_lengths": [
+      4,
+      5
+    ],
+    "unit_fold": {
+      "lmcut": [
+        4,
+        5
+      ],
+      "blind": [
+        4,
+        5
+      ],
+      "mas": [
+        4,
+        5
+      ]
+    },
+    "unit_step": {
+      "lmcut": [
+        16,
+        17
+      ],
+      "mas": [
+        16,
+        17
+      ]
+    },
+    "ilg": {
+      "vertices": 104,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 4,
+        "classes_per_graph": [
+          81,
+          81
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 6,
+        "joint_classes": 10517,
+        "orbits": [
+          3185,
+          7332
+        ]
+      }
+    },
+    "object": {
+      "vertices": 152,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          6,
+          6
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          140,
+          140
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 4,
+        "rounds": 7,
+        "joint_classes": 30344,
+        "orbits": [
+          8880,
+          21464
+        ]
+      }
+    }
+  },
+  "k4_gripper": {
+    "fold_lengths": [
+      9,
+      10
+    ],
+    "unit_fold": {
+      "lmcut": [
+        9,
+        10
+      ],
+      "blind": [
+        9,
+        10
+      ],
+      "mas": [
+        9,
+        10
+      ]
+    },
+    "unit_step": {
+      "lmcut": [
+        21,
+        22
+      ],
+      "mas": [
+        21,
+        22
+      ]
+    },
+    "ilg": {
+      "vertices": 123,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 3,
+        "classes_per_graph": [
+          17,
+          17
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 4,
+        "classes_per_graph": [
+          370,
+          370
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 7,
+        "joint_classes": 28259,
+        "orbits": [
+          11264,
+          16995
+        ]
+      }
+    },
+    "object": {
+      "vertices": 175,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 3,
+        "classes_per_graph": [
+          20,
+          20
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          549,
+          549
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 4,
+        "rounds": 8,
+        "joint_classes": 63744,
+        "orbits": [
+          23732,
+          40012
+        ]
+      }
+    }
+  },
+  "k4_within": {
+    "fold_lengths": [
+      4,
+      5
+    ],
+    "unit_fold": {
+      "lmcut": [
+        4,
+        5
+      ],
+      "blind": [
+        4,
+        5
+      ],
+      "mas": [
+        4,
+        5
+      ]
+    },
+    "ilg": {
+      "vertices": 116,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          6,
+          6
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 4,
+        "classes_per_graph": [
+          169,
+          169
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 6,
+        "joint_classes": 21224,
+        "orbits": [
+          10612,
+          10612
+        ]
+      }
+    },
+    "object": {
+      "vertices": 176,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          8,
+          8
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          348,
+          348
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 4,
+        "rounds": 7,
+        "joint_classes": 70448,
+        "orbits": [
+          35224,
+          35224
+        ]
+      }
+    }
+  },
+  "prism": {
+    "fold_lengths": [
+      7,
+      6
+    ],
+    "unit_fold": {
+      "lmcut": [
+        7,
+        6
+      ],
+      "blind": [
+        7,
+        6
+      ],
+      "mas": [
+        7,
+        6
+      ]
+    },
+    "ilg": {
+      "vertices": 156,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          360,
+          360
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 4,
+        "rounds": 7,
+        "joint_classes": 63880,
+        "orbits": [
+          31944,
+          31936
+        ]
+      }
+    },
+    "object": {
+      "vertices": 228,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          6,
+          6
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 6,
+        "classes_per_graph": [
+          688,
+          688
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 5,
+        "rounds": 8,
+        "joint_classes": 188696,
+        "orbits": [
+          94352,
+          94344
+        ]
+      }
+    }
+  },
+  "k33": {
+    "fold_lengths": [
+      7,
+      6
+    ],
+    "unit_fold": {
+      "lmcut": [
+        7,
+        6
+      ],
+      "blind": [
+        7,
+        6
+      ],
+      "mas": [
+        7,
+        6
+      ]
+    },
+    "ilg": {
+      "vertices": 156,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          133,
+          133
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 3,
+        "rounds": 7,
+        "joint_classes": 15944,
+        "orbits": [
+          7972,
+          7972
+        ]
+      }
+    },
+    "object": {
+      "vertices": 228,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          6,
+          6
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          240,
+          240
+        ]
+      },
+      "fwl3": {
+        "status": "distinguished",
+        "first_distinguishing_round": 4,
+        "rounds": 8,
+        "joint_classes": 44288,
+        "orbits": [
+          22144,
+          22144
+        ]
+      }
+    }
+  },
+  "k5_static": {
+    "fold_lengths": [
+      5,
+      6
+    ],
+    "unit_fold": {
+      "lmcut": [
+        5,
+        6
+      ],
+      "mas": [
+        5,
+        6
+      ]
+    },
+    "ilg": {
+      "vertices": 280,
+      "wl1": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 2,
+        "classes_per_graph": [
+          5,
+          5
+        ]
+      },
+      "fwl2": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "classes_per_graph": [
+          136,
+          136
+        ]
+      },
+      "fwl3": {
+        "status": "not_distinguished",
+        "first_distinguishing_round": null,
+        "rounds": 5,
+        "joint_classes": 9584,
+        "orbits": [
+          9584,
+          9584
+        ]
+      }
+    }
+  }
+}

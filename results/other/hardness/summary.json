@@ -1,0 +1,21 @@
+{
+  "decoupled_by_type": {
+    "nae": 32,
+    "parity": 32,
+    "sat3": 32
+  },
+  "decoupled_equal_solution_counts": {
+    "nae": 5,
+    "parity": 32,
+    "sat3": 1
+  },
+  "decoupled_two_components": 96,
+  "hard_connected": 96,
+  "hard_max_branch_assignments": 44,
+  "hard_max_cpu_seconds_including_parse_and_replay": 0.667758,
+  "hard_min_branch_assignments": 2,
+  "hard_plans_checked": 96,
+  "hard_plans_differing_from_plant": 50,
+  "matched_controls": 192,
+  "tasks": 288
+}
